@@ -1,7 +1,7 @@
 ## Hi there 👋
 # I'm Edson, a Software Engineer
 
-- 🔭 I’m currently working at [Symph](https://www.symph.co/)
+- 🔭 I’m currently working at [Send]([https://www.symph.co/](https://sendpayments.com/))
 - 📫 You can reach me at: edsycarreon@gmail.com
   
   
